@@ -32,7 +32,7 @@
   .tag { font-weight: 600; font-variant-numeric: tabular-nums; }
   .title { font-weight: 600; }
   li p { margin: 0; overflow-wrap: anywhere; }
-  li:has(.fig) { grid-template-columns: 136px 1fr 210px; }
+  #publications li { grid-template-columns: 200px 1fr; gap: 24px; padding: 18px 0; }
   .fig { display: block; align-self: center; background: #fff; cursor: zoom-in; }
   .zoom { width: 96vw; max-width: 1400px; max-height: 94vh; padding: 12px; border: 0; border-radius: 8px; background: #fff; overflow: auto; }
   .zoom::backdrop { background: rgb(0 0 0 / .7); }
@@ -48,8 +48,8 @@
     .intro img { width: 120px; }
     li { grid-template-columns: 1fr; gap: 2px; }
     .tag { color: var(--accent); }
-    li:has(.fig) { grid-template-columns: 1fr; }
-    .fig { max-width: 260px; margin-top: 8px; justify-self: start; }
+    #publications li { grid-template-columns: 1fr; gap: 10px; }
+    .fig { width: 100%; max-width: 260px; justify-self: start; }
   }
   @media print {
     body { max-width: none; padding: 0; font-size: 10.5pt; }
@@ -86,16 +86,16 @@
 
   <h3>Conference</h3>
   <ul>
-    <li><span class="tag">ICLR 2027</span><div><p class="title">LinPart: Unsupervised Part Discovery with a Single Linear Head</p><p class="meta"><b>Seungwoo Jang</b>, Kwangsu Kim</p><p class="meta">The Fifteenth International Conference on Learning Representations</p><p><a href="https://github.com/SE93WO/LinPart">Code</a></p></div><a class="fig" href="figure/linpart.png"><img src="figure/linpart.png" alt="Overview of LinPart: an input image, its frozen DINOv2 tokens, the shared linear head, the part assignment and the losses" width="1785" height="601"></a></li>
-    <li><span class="tag">ECCV 2026</span><div><p class="title">DICE: Disentangled Instance-Class knowlEdge prompt tuning via SAE for Vision-Language Models</p><p class="meta">Daeun Lee, <b>Seungwoo Jang</b>, Kwangsu Kim</p><p class="meta">The 19th European Conference on Computer Vision</p><p><a href="https://doi.org/10.1007/978-3-032-36846-1_35">Paper</a></p></div></li>
-    <li><span class="tag">WACV 2026</span><div><p class="title">TM-Adapter: Temporal Merge Adapter for Efficient Global Temporal Modeling</p><p class="meta">Woo Joo Hahm, <b>Seungwoo Jang</b>, Hyeon Tak Kim, Daeun Lee, Kwangsu Kim</p><p class="meta">The IEEE/CVF Winter Conference on Applications of Computer Vision</p><p><a href="https://doi.org/10.1109/WACV61042.2026.00592">Paper</a></p></div></li>
-    <li><span class="tag">IJCAI 2023</span><div><p class="title">Acoustic NLOS Imaging with Cross-Modal Knowledge Distillation</p><p class="meta">Ui-Hyeon Shin, <b>Seungwoo Jang</b>, Kwangsu Kim</p><p class="meta">International Joint Conference on Artificial Intelligence</p><p><a href="https://www.ijcai.org/proceedings/2023/156">Paper</a></p></div></li>
-    <li><span class="tag">SSCI 2021</span><div><p class="title">A Daily Tourism Demand Prediction Framework Based on Multi-head Attention CNN: The Case of The Foreign Entrant in South Korea</p><p class="meta">Dong-Keon Kim, Sung Kuk Shyn, Donghee Kim, <b>Seungwoo Jang</b>, Kwangsu Kim</p><p class="meta">IEEE Symposium Series on Computational Intelligence</p><p><a href="https://doi.org/10.1109/SSCI50451.2021.9659950">Paper</a></p></div></li>
+    <li><a class="fig" href="figure/linpart.png"><img src="figure/linpart-parts.png" alt="Overview of LinPart: an input image, its frozen DINOv2 tokens, the shared linear head, the part assignment and the losses" width="520" height="254"></a><div><p class="title">LinPart: Unsupervised Part Discovery with a Single Linear Head</p><p class="meta"><b>Seungwoo Jang</b>, Kwangsu Kim</p><p class="meta"><b>ICLR 2027</b></p><p><a href="https://github.com/SE93WO/LinPart">Code</a></p></div></li>
+    <li><a class="fig" href="figure/dice.png"><img src="figure/dice-thumb.png" alt="Overview of DICE: class and instance context modules, built on a sparse autoencoder, feed prompts into a frozen text encoder" width="800" height="368"></a><div><p class="title">DICE: Disentangled Instance-Class knowlEdge prompt tuning via SAE for Vision-Language Models</p><p class="meta">Daeun Lee, <b>Seungwoo Jang</b>, Kwangsu Kim</p><p class="meta"><b>ECCV 2026</b></p><p><a href="https://doi.org/10.1007/978-3-032-36846-1_35">Paper</a></p></div></li>
+    <li><a class="fig" href="figure/tm-adapter.png"><img src="figure/tm-adapter-thumb.png" alt="Frame-by-frame predictions on Kinetics-400 and Something-Something V2, where TM-Adapter stays correct on frames that the ST baseline misclassifies" width="800" height="440"></a><div><p class="title">TM-Adapter: Temporal Merge Adapter for Efficient Global Temporal Modeling</p><p class="meta">Woo Joo Hahm, <b>Seungwoo Jang</b>, Hyeon Tak Kim, Daeun Lee, Kwangsu Kim</p><p class="meta"><b>WACV 2026</b></p><p><a href="https://doi.org/10.1109/WACV61042.2026.00592">Paper</a></p></div></li>
+    <li><a class="fig" href="figure/acoustic-nlos.png"><img src="figure/acoustic-nlos-thumb.png" alt="Overview of the cross-modal knowledge distillation framework: an image teacher network guides an audio student network to estimate depth" width="800" height="422"></a><div><p class="title">Acoustic NLOS Imaging with Cross-Modal Knowledge Distillation</p><p class="meta">Ui-Hyeon Shin, <b>Seungwoo Jang</b>, Kwangsu Kim</p><p class="meta"><b>IJCAI 2023</b></p><p><a href="https://www.ijcai.org/proceedings/2023/156">Paper</a></p></div></li>
+    <li><a class="fig" href="figure/tourism.png"><img src="figure/tourism-thumb.png" alt="Structure of the multi-head attention CNN: five input variables pass through 1D CNNs and an attention module to the output sequence" width="800" height="553"></a><div><p class="title">A Daily Tourism Demand Prediction Framework Based on Multi-head Attention CNN: The Case of The Foreign Entrant in South Korea</p><p class="meta">Dong-Keon Kim, Sung Kuk Shyn, Donghee Kim, <b>Seungwoo Jang</b>, Kwangsu Kim</p><p class="meta"><b>SSCI 2021</b></p><p><a href="https://doi.org/10.1109/SSCI50451.2021.9659950">Paper</a></p></div></li>
   </ul>
 
   <h3>Journal</h3>
   <ul>
-    <li><span class="tag">2022</span><div><p class="title">Deep non-line-of-sight imaging using echolocation</p><p class="meta"><b>Seungwoo Jang</b>, Ui-Hyeon Shin, Kwangsu Kim</p><p class="meta">Sensors</p><p><a href="https://www.mdpi.com/1424-8220/22/21/8477">Paper</a></p></div></li>
+    <li><a class="fig" href="figure/echolocation.png"><img src="figure/echolocation-thumb.png" alt="Echolocation-based imaging of a hidden object: ground-truth depth map and prediction; the enlarged figure shows the network" width="520" height="254"></a><div><p class="title">Deep non-line-of-sight imaging using echolocation</p><p class="meta"><b>Seungwoo Jang</b>, Ui-Hyeon Shin, Kwangsu Kim</p><p class="meta"><b>Sensors 2022</b></p><p><a href="https://www.mdpi.com/1424-8220/22/21/8477">Paper</a></p></div></li>
   </ul>
 </section>
 
@@ -105,7 +105,7 @@
     <li><span class="tag">2024 – Present</span><div><p class="title">Research on Improving Intelligent Command and Control Capabilities Based on Generative AI and Real-Time 3D Digital Twin Construction</p></div></li>
     <li><span class="tag">2023 – 2025</span><div><p class="title">Development of Personal Video Information Privacy Protection Technology Capable of AI Learning in an Autonomous Driving Environment</p></div></li>
     <li><span class="tag">2022 – 2023</span><div><p class="title">AI Image-Based Classification System of Body Types for Sports Participants</p></div></li>
-    <li><span class="tag">2022</span><div><p class="title">Development and Validation of an AI Model for Golf</p></div></li>
+    <li><span class="tag">2022</span><div><p class="title">AI-Based Personalized Golf Swing Modeling by Body Type</p></div></li>
     <li><span class="tag">2021 – 2022</span><div><p class="title">Clustering of Long-term Functional Recovery Patterns in First-ever Stroke Patients using Machine Learning Algorithms</p></div></li>
     <li><span class="tag">2020</span><div><p class="title">AI-Based Forecasting Model for Inbound Tourists to South Korea</p></div></li>
     <li><span class="tag">2020 – 2022</span><div><p class="title">Reconstruction of Non-Line-of-Sight Scene for VR/AR Contents</p></div></li>

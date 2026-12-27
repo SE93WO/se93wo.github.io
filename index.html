@@ -22,8 +22,8 @@
   a { color: var(--accent); text-underline-offset: 3px; }
   h1 { margin: 0 0 8px; font-size: 2.25rem; line-height: 1.2; }
   header p { margin: 0; }
-  .intro { display: flex; justify-content: space-between; align-items: center; gap: 32px; }
-  .intro img { flex: none; width: 140px; height: auto; border-radius: 6px; }
+  .intro { display: grid; grid-template-columns: 200px 1fr; align-items: center; gap: 24px; }
+  .intro img { width: 160px; height: auto; border-radius: 6px; }
   section { margin-top: 48px; scroll-margin-top: 16px; }
   h2 { margin: 0 0 16px; font-size: 1.4rem; }
   h3 { margin: 32px 0 12px; font-size: 1.05rem; color: var(--accent); }
@@ -44,7 +44,7 @@
   @media (max-width: 560px) {
     body { padding: 36px 18px 56px; }
     h1 { font-size: 1.9rem; }
-    .intro { flex-direction: column-reverse; align-items: flex-start; gap: 20px; }
+    .intro { grid-template-columns: 1fr; gap: 20px; }
     .intro img { width: 120px; }
     li { grid-template-columns: 1fr; gap: 2px; }
     .tag { color: var(--accent); }
@@ -62,12 +62,12 @@
 
 <header>
   <div class="intro">
+  <img src="figure/photo.jpg" alt="Portrait of Seungwoo Jang" width="405" height="523">
   <div>
   <h1>Seungwoo Jang</h1>
   <p>Ph.D. Student, Department of Artificial Intelligence<br>Sungkyunkwan University (SKKU)</p>
   <p><a href="mailto:sewo@skku.edu">sewo@skku.edu</a> &middot; <a href="https://scholar.google.com/citations?user=CC5kscEAAAAJ&amp;hl=en">Google Scholar</a> &middot; <a href="https://github.com/SE93WO">GitHub</a></p>
   </div>
-  <img src="figure/photo.jpg" alt="Portrait of Seungwoo Jang" width="405" height="523">
   </div>
 </header>
 

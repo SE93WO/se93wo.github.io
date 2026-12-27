@@ -22,6 +22,8 @@
   a { color: var(--accent); text-underline-offset: 3px; }
   h1 { margin: 0 0 8px; font-size: 2.25rem; line-height: 1.2; }
   header p { margin: 0; }
+  .intro { display: flex; justify-content: space-between; align-items: center; gap: 32px; }
+  .intro img { flex: none; width: 140px; height: auto; border-radius: 6px; }
   nav { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 24px; padding: 12px 0; border-block: 1px solid var(--line); }
   section { margin-top: 48px; scroll-margin-top: 16px; }
   h2 { margin: 0 0 16px; font-size: 1.4rem; }
@@ -36,6 +38,8 @@
   @media (max-width: 560px) {
     body { padding: 36px 18px 56px; }
     h1 { font-size: 1.9rem; }
+    .intro { flex-direction: column-reverse; align-items: flex-start; gap: 20px; }
+    .intro img { width: 120px; }
     li { grid-template-columns: 1fr; gap: 2px; }
     .tag { color: var(--accent); }
   }
@@ -50,12 +54,17 @@
 <body>
 
 <header>
+  <div class="intro">
+  <div>
   <h1>Seungwoo Jang</h1>
   <p>Ph.D. Student, Department of Artificial Intelligence<br>Sungkyunkwan University (SKKU)</p>
   <p><a href="mailto:sewo@skku.edu">sewo@skku.edu</a></p>
   <!-- 링크를 추가하려면 아래 줄의 주석을 풀고 주소를 바꾸세요.
   <p><a href="https://scholar.google.com/...">Google Scholar</a> · <a href="https://github.com/...">GitHub</a></p>
   -->
+  </div>
+  <img src="photo.jpg" alt="Portrait of Seungwoo Jang" width="405" height="523">
+  </div>
   <nav aria-label="Sections">
     <a href="#education">Education</a>
     <a href="#publications">Publications</a>

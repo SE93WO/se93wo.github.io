@@ -36,7 +36,7 @@
   .fig { display: block; align-self: center; background: #fff; cursor: zoom-in; }
   .zoom { width: 96vw; max-width: 1400px; max-height: 94vh; padding: 12px; border: 0; border-radius: 8px; background: #fff; overflow: auto; }
   .zoom::backdrop { background: rgb(0 0 0 / .7); }
-  .zoom img { display: block; width: 100%; min-width: 800px; height: auto; cursor: zoom-out; }
+  .zoom img { display: block; width: 100%; min-width: 800px; height: auto; max-height: calc(94vh - 80px); object-fit: contain; cursor: zoom-out; }
   .zoom button { position: sticky; left: 0; top: 0; margin-bottom: 8px; padding: 6px 14px; border: 1px solid #b9c4be; border-radius: 6px; background: #fff; color: #1d2521; font: inherit; cursor: pointer; }
   .fig img { display: block; width: 100%; height: auto; }
   .meta { color: var(--muted); }
@@ -95,7 +95,7 @@
 
   <h3>Journal</h3>
   <ul>
-    <li><a class="fig" href="figure/echolocation.png"><img src="figure/echolocation-thumb.png" alt="Echolocation-based imaging of a hidden object: ground-truth depth map and prediction; the enlarged figure shows the network" width="520" height="254"></a><div><p class="title">Deep non-line-of-sight imaging using echolocation</p><p class="meta"><b>Seungwoo Jang</b>, Ui-Hyeon Shin, Kwangsu Kim</p><p class="meta"><b>Sensors 2022</b></p><p><a href="https://www.mdpi.com/1424-8220/22/21/8477">Paper</a></p></div></li>
+    <li><a class="fig" href="figure/nlos-setup.png"><img src="figure/nlos-setup-thumb.png" alt="Acoustic non-line-of-sight setup: sound from a speaker reflects off a wall, reaches an object hidden behind an occluder and returns to a microphone" width="800" height="530"></a><div><p class="title">Deep non-line-of-sight imaging using echolocation</p><p class="meta"><b>Seungwoo Jang</b>, Ui-Hyeon Shin, Kwangsu Kim</p><p class="meta"><b>Sensors 2022</b></p><p><a href="https://www.mdpi.com/1424-8220/22/21/8477">Paper</a></p></div></li>
   </ul>
 </section>
 

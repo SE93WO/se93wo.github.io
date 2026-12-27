@@ -24,7 +24,6 @@
   header p { margin: 0; }
   .intro { display: flex; justify-content: space-between; align-items: center; gap: 32px; }
   .intro img { flex: none; width: 140px; height: auto; border-radius: 6px; }
-  nav { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 24px; padding: 12px 0; border-block: 1px solid var(--line); }
   section { margin-top: 48px; scroll-margin-top: 16px; }
   h2 { margin: 0 0 16px; font-size: 1.4rem; }
   h3 { margin: 32px 0 12px; font-size: 1.05rem; color: var(--accent); }
@@ -45,7 +44,6 @@
   }
   @media print {
     body { max-width: none; padding: 0; font-size: 10.5pt; }
-    nav { display: none; }
     li { break-inside: avoid; }
     h2, h3 { break-after: avoid; }
   }
@@ -65,11 +63,6 @@
   </div>
   <img src="photo.jpg" alt="Portrait of Seungwoo Jang" width="405" height="523">
   </div>
-  <nav aria-label="Sections">
-    <a href="#education">Education</a>
-    <a href="#publications">Publications</a>
-    <a href="#service">Academic Service</a>
-  </nav>
 </header>
 
 <main>
